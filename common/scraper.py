@@ -39,7 +39,7 @@ DEFAULT_REQUEST_HEADERS = {
 
 
 # luminati account credentials
-PORT = 22225
+PORT = 44445
 
 
 logger = logging.getLogger(__name__)
